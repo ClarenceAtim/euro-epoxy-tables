@@ -1,0 +1,34 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shipping Epoxy Tables in Europe | Euro Epoxy Tables</title><meta name="description" content="How made-to-order epoxy tables are packed and delivered across Europe, with final delivery cost confirmed by quote.">
+<link rel="canonical" href="https://clarenceatim.github.io/euro-epoxy-tables/shipping-europe/"><meta property="og:title" content="Shipping Epoxy Tables in Europe | Euro Epoxy Tables"><meta property="og:description" content="How made-to-order epoxy tables are packed and delivered across Europe, with final delivery cost confirmed by quote.">
+<meta property="og:type" content="website"><meta property="og:locale" content="en_IE"><style>
+:root{color-scheme:light;--ink:#241611;--cream:#f7efe4;--brown:#3b160d;--gold:#c99a3c}
+*{box-sizing:border-box}body{margin:0;font-family:Georgia,serif;background:var(--cream);color:var(--ink)}
+header{background:var(--brown);color:#fff;padding:1rem}header a{color:#fff;text-decoration:none}
+nav{display:flex;gap:1rem;flex-wrap:wrap;margin-top:.5rem}nav a{font-size:.95rem}
+main{max-width:1100px;margin:auto;padding:1rem}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1rem}
+.card{background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,.08)}
+.card img{width:100%;height:180px;object-fit:cover}.card div{padding:.8rem}.price{font-weight:bold;color:var(--brown)}
+.button{display:inline-block;background:var(--gold);color:#241611;padding:.6rem 1rem;border-radius:8px;text-decoration:none;font-weight:bold}
+.viewer{background:#fff;border-radius:12px;padding:1rem}.stage{perspective:900px;overflow:hidden;border-radius:10px;touch-action:pan-y;cursor:grab}
+.stage img{width:100%;height:420px;object-fit:cover;transition:transform .25s;user-select:none;-webkit-user-drag:none}
+.thumbs{display:flex;gap:.5rem;margin-top:.5rem}.thumbs img{width:80px;height:60px;object-fit:cover;border-radius:6px;cursor:pointer;border:2px solid transparent}
+.thumbs img.on{border-color:var(--gold)}h1,h2,p,td{overflow-wrap:anywhere}footer{background:var(--brown);color:#fff;padding:1rem;margin-top:2rem}
+input,textarea,select{width:100%;padding:.6rem;margin:.3rem 0 1rem;border:1px solid #ccc;border-radius:6px;max-width:100%}
+</style></head><body>
+<header><a href="https://clarenceatim.github.io/euro-epoxy-tables/"><strong>Euro Epoxy Tables</strong></a><nav>
+<a href="https://clarenceatim.github.io/euro-epoxy-tables/shop/">Shop</a><a href="https://clarenceatim.github.io/euro-epoxy-tables/category/dining-tables/">Epoxy Dining Tables</a><a href="https://clarenceatim.github.io/euro-epoxy-tables/category/round-tables/">Round Epoxy Tables</a><a href="https://clarenceatim.github.io/euro-epoxy-tables/category/coffee-tables/">Epoxy Coffee Tables</a><a href="https://clarenceatim.github.io/euro-epoxy-tables/category/ocean-tables/">Ocean Epoxy Tables</a><a href="https://clarenceatim.github.io/euro-epoxy-tables/category/console-benches/">Consoles & Benches</a>
+<a href="https://clarenceatim.github.io/euro-epoxy-tables/shipping-europe/">Shipping in Europe</a><a href="https://clarenceatim.github.io/euro-epoxy-tables/faq/">FAQ</a><a href="https://clarenceatim.github.io/euro-epoxy-tables/contact/">Contact</a></nav></header>
+<main><h1>Shipping in Europe</h1><p>Tables are made to order, then packed in protective crating for courier delivery across Europe. Your final quote confirms the delivery cost and timing for your country before any payment is taken.</p><p>Before dispatch you receive photos of your finished table for approval.</p></main><footer><p>Euro Epoxy Tables — handmade epoxy resin tables, made to order for Europe. Prices in EUR, guide prices confirmed by quote before payment.</p></footer>
+<script>
+document.querySelectorAll('.viewer').forEach(v=>{
+ const imgs=[...v.querySelectorAll('.thumbs img')];const main=v.querySelector('.stage img');let i=0;
+ function show(n){i=(n+imgs.length)%imgs.length;main.src=imgs[i].dataset.full;imgs.forEach((t,j)=>t.classList.toggle('on',j===i));}
+ imgs.forEach((t,j)=>t.addEventListener('click',()=>show(j)));
+ let sx=null;const stage=v.querySelector('.stage');
+ stage.addEventListener('pointerdown',e=>{sx=e.clientX;});
+ stage.addEventListener('pointermove',e=>{if(sx===null)return;const dx=e.clientX-sx;main.style.transform=`rotateY(${Math.max(-18,Math.min(18,dx/8))}deg) scale(1.03)`;if(Math.abs(dx)>60){show(i+(dx<0?1:-1));sx=e.clientX;}});
+ stage.addEventListener('pointerup',()=>{sx=null;main.style.transform='';});
+ setInterval(()=>{if(!document.hidden&&sx===null)show(i+1);},5000);
+});
+</script></body></html>
